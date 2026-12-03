@@ -56,18 +56,80 @@ Confirmed by the founders: a fixed commission on bookings, deducted from the pro
 
 | Layer | Choice |
 |---|---|
-| Frontend | [Next.js](https://nextjs.org) + TypeScript + [Tailwind CSS](https://tailwindcss.com) |
-| Database | [PostgreSQL](https://www.postgresql.org) |
+| Frontend | [Next.js](https://nextjs.org) (App Router) + TypeScript + [Tailwind CSS](https://tailwindcss.com) + [next-intl](https://next-intl.dev) (FR/EN) |
+| Database / ORM | [PostgreSQL](https://www.postgresql.org) + [Drizzle ORM](https://orm.drizzle.team) (`drizzle-orm` + `pg`) |
 | Authentication | [Better Auth](https://www.better-auth.com) |
 | Deployment | [Vercel](https://vercel.com) |
 | Payment | Stripe Connect |
 
 ## Project status
 
-The project is just starting: this repository contains no code yet. Installation and run instructions will be added with the first version of the app.
+Sprint S0 technical foundations are in place:
+
+- Next.js (App Router) with strict TypeScript and Tailwind CSS
+- PostgreSQL local setup (`docker-compose.yml`) and Drizzle ORM (`drizzle-orm` + `pg` + `drizzle-kit`)
+- Better Auth wired to PostgreSQL
+- Bilingual FR/EN internationalization (`next-intl`)
+- GitHub Actions CI (`.github/workflows/ci.yml`) running lint, typecheck, and build
+
+## Getting started
+
+### Prerequisites
+
+- Node.js 22+ and `npm`
+- Docker (for the local PostgreSQL 16 database)
+
+### Local development
+
+1. Install dependencies:
+
+   ```bash
+   npm install
+   ```
+
+2. Create your local environment file from `.env.example` and set a strong `BETTER_AUTH_SECRET` (for example with `openssl rand -base64 32`):
+
+   ```bash
+   cp .env.example .env
+   ```
+
+3. Start the local PostgreSQL container:
+
+   ```bash
+   docker compose up -d
+   ```
+
+4. Apply database migrations:
+
+   ```bash
+   npm run db:migrate
+   ```
+
+5. Start the development server:
+
+   ```bash
+   npm run dev
+   ```
+
+   The app is available at `http://localhost:3000`.
+
+### Useful scripts
+
+| Script | Description |
+|---|---|
+| `npm run dev` | Start the Next.js development server |
+| `npm run lint` | Run ESLint |
+| `npm run typecheck` | Run TypeScript type checking (`tsc --noEmit`) |
+| `npm run build` | Build the production Next.js bundle |
+| `npm run db:generate` | Generate Drizzle SQL migrations from schema changes |
+| `npm run db:migrate` | Apply Drizzle migrations to PostgreSQL |
+| `npm run db:push` | Push the Drizzle schema directly to PostgreSQL |
+| `npm run db:studio` | Open Drizzle Studio |
 
 ## Repository documentation
 
+- [`PRD.md`](PRD.md): product scope, business rules, and open questions.
+- [`ROADMAP.md`](ROADMAP.md): sprint breakdown (S0 to S9) and deliverables.
 - [`PRODUCT.md`](PRODUCT.md): design context (users in use, positioning, brand, principles); scope and open questions are in the PRD.
 - [`CLAUDE.md`](CLAUDE.md): working rules for designing and verifying the interface.
 
