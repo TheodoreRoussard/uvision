@@ -20,7 +20,7 @@ Decided by the team:
 
 ## Users
 
-**The individual client** arrives with a need (wedding, event, portrait…), a place and a price range, often on a phone, and wants to reach a booking without asking for a quote. They book in one of two ways: by choosing a creative from their profile and portfolio, or (after the MVP) by publishing their need as an announcement and picking among the creatives who apply.
+**The individual client** arrives with a need (wedding, event, portrait…), a place and a price range, often on a phone, and wants to reach a booking without asking for a quote. They book in one of two ways: by choosing a creative from their profile and portfolio, or (after the MVP) by publishing their need as an announcement and picking among the creatives who apply. A booking is confirmed straight away (or once the deposit is paid), without waiting for the creative. Large projects such as a feature film go through a quote instead (after the MVP).
 
 **The creative** (photographer, videographer or both, often a student) manages a storefront: portfolio, priced services, calendar, deposit settings, bookings and messages. They work from desktop as much as from mobile.
 
@@ -67,21 +67,22 @@ Design constraints:
 - **Two languages:** every screen works in French and English, including longer French strings. The default language is not decided.
 - **Money on screen:** price, deposit, balance, due dates and refund conditions are shown before the user commits.
 - **Sensitive data:** identity documents and payment details are handled by the payment provider; screens never ask for more than they need.
-- **Open questions:** several screens depend on undecided rules (quotes, booking confirmation, announcement pricing, experienced filter, GDC rules). Check `PRD.md` (Open Questions) and ask before designing one of them; invent nothing.
+- **Open questions:** several screens depend on undecided rules (what counts as a large project for a quote, cancellation by the creative, announcement pricing, experienced filter, GDC rules). Check `PRD.md` (Open Questions) and ask before designing one of them; invent nothing.
 
 ## Brand Commitments
 
 - **Name:** Uvision.
 - **Slogan:** « Réservez * Créez * Brillez » (Book, Create, Shine). The slogan exists in French only.
 - **Positioning line:** « Simple. Rapide. Instantané. » (Simple. Fast. Instant.) In French only.
-- **Colours:** blue, purple, grey and white are the founders' initial orientation, explicitly not binding.
-- **Creative freedom:** there is no logo, mascot, brand guidelines or mockup. The founders deliberately leave the team free to propose its vision; logo, mascot and guidelines are among the directions to explore.
+- **Visual identity by an external web designer (founders' decision, 22 December 2026):** the founders hired a web designer for the visual identity of the app and the website. The logo and the mockups are expected around 29 December 2026; the team integrates them as delivered. The team no longer proposes its own logo, mascot, palette or art direction.
+- **Colours:** blue, purple, grey and white were the founders' initial orientation; the designer's mockups replace it once delivered.
+- **Until the mockups arrive:** screens are built for structure and behaviour with AlignUI's neutral defaults, without inventing a visual direction, so the designer's identity can be applied through `DESIGN.md` tokens without rework.
 
 ## Evidence on Hand
 
 Sources and research are listed in `PRD.md` (Evidence).
 
-Gaps that must not be filled with invention in designs: no logo, no portfolio photos or videos, no real registered creative, no review or testimonial, no usage figures, no confirmed partnership with a brand or school. Use clearly marked placeholders instead.
+Gaps that must not be filled with invention in designs: no logo until the designer delivers it, no portfolio photos or videos, no real registered creative, no review or testimonial, no usage figures, no confirmed partnership with a brand or school. Use clearly marked placeholders instead.
 
 ## Product Principles
 

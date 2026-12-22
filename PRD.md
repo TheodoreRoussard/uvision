@@ -46,11 +46,13 @@ Project success (6 April 2027) is **the whole specification built, tested and re
 - Interface in French and English.
 - Payment through Stripe, connected to Uvision (Stripe Connect; confirmed by the founders): the client pays on the platform, never directly to the creative.
 - Commission, fixed and deducted from the creative's payout: **5%** for professionals, **2%** for students of partner schools. Experience shows in the creative's base price, not in the rate.
+- **Booking confirmation (founders, 22 Dec. 2026):** the creative does not accept bookings. A booking is confirmed immediately, or as soon as the deposit is paid when the service requires one. The creative can cancel a confirmed booking. Reviews open once the booking is confirmed.
 
 **Showroom release — by 6 April 2027 (feature freeze 28 March)** — the rest of the specification, built on top of the MVP:
 - Trust and session: validation code given at the end of the session that releases the payment; SMS confirmation; full creative verification (identity document, SIRET number, optional for students, IBAN, two-factor authentication); interactive map of results and geolocation.
 - Community: Graine de Champion (points per shoot, 50 levels in five groups — Apprentis, Confirmés, Experts, Élite, Champions (apprentices, confirmed, experts, elite, champions) — national and international rankings, badges, yearly rewards); Uvision Award (photo and video competition twice a year, open to creatives only, voting by registered users).
 - Other segments: Company and School accounts, calls for tenders, casting.
+- **Quotes for large projects** (founders, 22 Dec. 2026): fixed-price booking stays the rule; a quote is kept only for large projects (a feature film, for example). The client sends a request, the creative answers with a price, the client accepts and pays on the platform, which creates the booking.
 - **Announcements**, the second way to book, kept by the founders next to direct choice: the client publishes a need (category, date, place, budget) as an announcement, the matching creatives see it in their feed and apply, and the client picks one.
 - Growth: promo codes; AI recommendations; extension to other visual professions (graphic designers, video editors, motion designers, illustrators, retouchers, content creators).
 - Secondary features: favourites, FAQ, blog, partners page, « le saviez-vous », yearly recap, comparison of creatives, temporary account deactivation.
@@ -58,7 +60,7 @@ Project success (6 April 2027) is **the whole specification built, tested and re
 **Out of scope**
 - Going live (live payment keys, domain, first real users) — done by the founders after the showroom, from the team's go-live procedure.
 - Uvision Ads — set aside by the founders for a future version: ads would hurt a professional platform's credibility and earn little (about €150 for 30,000 views against about €12.50 net per €150 booking).
-- Logo or mascot contest — an idea for the official launch.
+- Logo or mascot contest — superseded: the founders' web designer delivers the logo (December 2026).
 - International launch — a longer-term ambition of the founders.
 - Manual quality curation of creatives — not in the specification; see Risks.
 
@@ -80,8 +82,10 @@ Project success (6 April 2027) is **the whole specification built, tested and re
 | 10 | Ready for launch (6 Apr.) | Security and GDPR checks passed, handover pack and go-live procedure delivered to the founders | pending | — |
 
 ## Open Questions
-- [ ] **Quotes:** does the « PROJET » slot (price on quote) exist, given the "no quotes" promise? — to confirm with the founders.
-- [ ] **Booking confirmation:** is a booking confirmed automatically once paid, or does the creative accept it? This decides when reviews open (team decision: reviews open once the booking is confirmed, to confirm with the founders).
+- [x] **Quotes:** kept only for large projects, such as a feature film; fixed-price booking stays the rule (founders, 22 Dec. 2026).
+- [ ] **What counts as a large project:** is a quote allowed by category (Video / film production), above an amount, or for any service the creative marks « on quote »? Is the commission the same? — needed before S8.
+- [x] **Booking confirmation:** no acceptance by the creative; confirmed immediately, or once the deposit is paid if there is one; the creative can cancel (founders, 22 Dec. 2026). Reviews open at confirmation.
+- [ ] **Cancellation by the creative:** up to when, with what refund to the client (full, deposit included, presumably), and with what consequence for the creative (visible on the profile, Graine de Champion points)? — needed before S3 (4 January).
 - [ ] **Success targets:** conversion and "regular clients" thresholds after launch.
 - [x] **Commission:** fixed, deducted from the creative's payout — 5% for professionals, 2% for students of partner schools (founders, Nov. 2026).
 - [ ] **Partner schools:** which schools, and which email domains prove a student's status?
@@ -90,7 +94,8 @@ Project success (6 April 2027) is **the whole specification built, tested and re
 - [ ] **Announcements:** do creatives apply with their listed services and prices, or with a custom price? A custom price comes close to the quote the product promises to remove.
 - [ ] **Beta testers:** how many clients and survey creatives will test the beta, and do the photo/video respondents suffice (most respondents are illustrators)?
 - [ ] **Intellectual property:** the code currently belongs to the school; transfer terms to the founders are to be clarified.
-- [ ] **Name:** "Uvision" vs "YouVision".
+- [ ] **Name:** "Uvision" vs "YouVision" — the designer's logo may settle it.
+- [ ] **Designer's mockups:** which screens they cover (MVP journey only, or also the post-MVP modules and the website), mobile and desktop, dark theme, French and English strings, the file format (Figma or images), whether the source files and a component library come with them, and whom to ask when a screen is missing — to confirm with the founders when the mockups arrive (around 29 December).
 - [ ] **Validation code and payment release:** photos are delivered after the session; is the payment released when the code is entered, or when the photos are delivered?
 - [ ] **Graine de Champion rules:** the role of speed in the score, the benefits attached to rewards, and how levels "never reset" while the career score can go down — needed before S7.
 
@@ -100,7 +105,8 @@ Project success (6 April 2027) is **the whole specification built, tested and re
 | Disintermediation: client and creative move off-platform after the first contact to avoid fees | High | High | Payment and messaging stay on the platform; low commission (5%, 2% for students); value only earned on-platform (reviews, future GDC points) |
 | Empty results: France-wide and twelve categories spread few creatives thin, so many searches return nothing | High | High | Onboard survey respondents before opening to clients; search results that suggest nearby areas or related categories; track empty searches |
 | No validated client demand ("book without a quote" is a founders' observation) | Medium | High | User tests with clients on the beta before production |
-| Unfair reviews: reviews open once the booking is confirmed, before the session takes place | Medium | Medium | Confirm the rule; revisit when the validation code ships |
+| Unfair reviews: bookings are confirmed at booking or deposit, so reviews open before the session takes place | High | Medium | Open reviews after the session date at the earliest; revisit when the validation code ships |
+| Creatives cancel freely since they never accept bookings (calendar not kept up to date, better offer elsewhere) | Medium | High | Full refund to the client; cancellations visible on the profile and counted against the creative; reminder to keep the calendar current |
 | Uneven quality with identity-only verification (successful platforms accept 2–30% of applicants) | Medium | Medium | Plan manual curation post-MVP |
 | Survey sample does not represent creatives in the target (72% students, 46% illustrators) | High | Medium | Recruit photo/video creatives specifically for beta tests |
 | Payment and identity data breach (GDPR) | Low | High | Delegate identity and card data to the payment provider; threat model and security tests before production |
@@ -109,4 +115,4 @@ Project success (6 April 2027) is **the whole specification built, tested and re
 | No one maintains the platform after the showroom | High | Medium | Handover pack, go-live procedure and known-issues list written for whoever the founders hire |
 
 ---
-*Status: DRAFT — requirements only. Implementation planning pending via /plan. Created 2026-11-23, revised 2026-11-23 (client focus, France-wide, all categories, reviews after confirmation), revised 2026-11-26 (MVP by 14 February; whole specification by the showroom; 8 h per person per week; founders go live), revised 2026-11-26 (founders' answers to the first meeting: commission 5% / 2%, Stripe, announcements kept, Ads set aside, experienced filter, Behance link), revised 2026-11-27 (single source for scope, business rules and open questions; PRODUCT.md now points here).*
+*Status: DRAFT — requirements only. Implementation planning pending via /plan. Created 2026-11-23, revised 2026-11-23 (client focus, France-wide, all categories, reviews after confirmation), revised 2026-11-26 (MVP by 14 February; whole specification by the showroom; 8 h per person per week; founders go live), revised 2026-11-26 (founders' answers to the first meeting: commission 5% / 2%, Stripe, announcements kept, Ads set aside, experienced filter, Behance link), revised 2026-11-27 (single source for scope, business rules and open questions; PRODUCT.md now points here), revised 2026-12-22 (visual identity by the founders' web designer; logo and mockups expected around 29 December), revised 2026-12-22 (founders' answers: bookings confirmed without the creative's acceptance, creative can cancel; quotes only for large projects).*

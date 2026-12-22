@@ -15,7 +15,20 @@ Visual version (status, Gantt chart, per-person filter): [`docs/index.html`](doc
 - **Each role owner builds the slice of their domain** and reviews the others' work in that domain (security, data, payments).
 - **The client experience leads.** The creative storefront comes first only because the client journey needs creatives to find; every screen is judged by what it brings to the client.
 - **Post-MVP modules are built in priority order:** trust and session, then community, then companies and schools, then announcements, AI and secondary features. Anything unfinished at the feature freeze (28 March) is delivered specified and documented.
-- **Nothing is built yet** (23 November 2026).
+- **The visual identity comes from the founders' web designer** (decided 22 December 2026). Logo and mockups are expected around 29 December, during S2. Théodore no longer creates the visual direction: he turns the mockups into `DESIGN.md` and Tailwind tokens, checks them against the PRD, and designs with `impeccable` only the screens the mockups do not cover. Until then, screens are built with AlignUI's neutral defaults.
+- **Bookings and quotes (founders, 22 December 2026):** a booking is confirmed without the creative's acceptance, immediately or once the deposit is paid, and the creative can cancel it. Quotes are kept only for large projects (a feature film, for example) and are built in S8 with announcements, which share the same « custom price, then booking » flow.
+
+## Progress at 22 December 2026 (S2, day 2)
+
+About two sprints behind: S0 is partly done, S1 has not started.
+
+| Sprint | Status | Detail |
+|---|---|---|
+| S0 | Partly done | Done: PRD and roadmap (Théodore); security requirements, `SECURITY.md` (Ludwig, on `main`); repository scaffold, Next.js, Drizzle, Better Auth, i18n, CI (Alexandre, on `feat/s0-foundations`, not merged). Missing: data model beyond authentication tables (Parikshit); GitHub milestones and issues, Stripe Connect note, financial specification (Théodore); risk analysis, threat model and permissions matrix not in the repository (Abdrahmane); data dictionary and indicators not in the repository (Maya). |
+| S1 | Not started | No storefront screen or business table yet. |
+| S2 | Not started | Runs over the holidays. The designer's logo and mockups are expected around 29 December. |
+
+**To catch up before follow-up meeting 3 (4–9 January):** merge the scaffold and the PRD branch into `main`; data model v1; GitHub milestones and issues; Stripe note and financial specification; then the storefront (M1). The search (M2) will probably not be ready for the meeting demo: say so at the meeting rather than hide it.
 
 ## Timeline
 
@@ -44,9 +57,9 @@ Nothing user-visible yet. Every later sprint depends on these decisions.
 | Ludwig | With Abdrahmane: risk analysis v1; threat model v1; permissions matrix |
 | Maya | Data dictionary v1, aligned with the data model; key indicators (bookings, conversion, cancellations, retention); recruit photo and video beta testers from the survey |
 | Alexandre | Repository scaffold (Next.js, TypeScript, Tailwind), CI, Better Auth wired in, i18n setup (French and English) |
-| Théodore | Progress tracking on GitHub for the founders (repository created; milestones M1 – M10, one issue per deliverable, kept up to date each sprint); Stripe Connect study and decision note; financial specification (booking statuses, deposit rules, commission of 5% or 2% for partner-school students deducted from the payout, refunds, payouts, validation code); design direction centred on the client journey: `impeccable init`, then `DESIGN.md` with AlignUI |
+| Théodore | Progress tracking on GitHub for the founders (repository created; milestones M1 – M10, one issue per deliverable, kept up to date each sprint); Stripe Connect study and decision note; financial specification (booking statuses, deposit rules, commission of 5% or 2% for partner-school students deducted from the payout, refunds, payouts, validation code); `impeccable init` and AlignUI as the component base (the visual direction itself now comes from the founders' designer) |
 
-**Exit criteria:** the data model and permissions matrix are reviewed by the whole team; `DESIGN.md` exists.
+**Exit criteria:** the data model and permissions matrix are reviewed by the whole team. (`DESIGN.md` moves to S2, written from the designer's mockups.)
 
 ### S1 — Creative storefront (07/12 – 20/12)
 | Who | Deliverable |
@@ -55,7 +68,7 @@ Nothing user-visible yet. Every later sprint depends on these decisions.
 | Parikshit | Schema and migrations for users, profiles, portfolios, services and availability; image storage |
 | Abdrahmane | Authentication hardening (password policy, sessions, account recovery); upload security; ownership checks; phone verification flow; student status through a partner school email address |
 | Ludwig | With Abdrahmane: authentication hardening; upload security; ownership checks; phone and school email verification |
-| Théodore | Design of the onboarding, storefront and search screens (`impeccable shape`); services and prices API; deposit settings; creative payment account in Stripe test mode |
+| Théodore | Wireframes and states (empty, error, loading) of the onboarding, storefront and search screens in AlignUI defaults, for Alexandre to build before the mockups arrive; services and prices API; deposit settings; creative payment account in Stripe test mode |
 | Maya | French and English copy for these screens; seed data (fictional creatives across France, all twelve categories); tracking plan |
 
 **Milestone M1 done:** a creative signs up and publishes a storefront.
@@ -66,7 +79,7 @@ Nothing user-visible yet. Every later sprint depends on these decisions.
 | Alexandre | Search page, profile card, full profile; advanced filters, including availability and « experienced » |
 | Parikshit | Search queries by category, budget, type, name, city and postcode across France, with the filters; performance |
 | Maya | Ranking criteria; definition of the advanced filters, including the « experienced » threshold (completed bookings); handling of empty results (nearby areas, related categories); recommendation study v1 |
-| Théodore | Design of the booking, personal space and messaging screens; booking API contract |
+| Théodore | Integration of the designer's mockups and logo (expected around 29/12): `DESIGN.md` and Tailwind tokens derived from them, gaps and conflicts with the PRD listed for the founders; restyling of the S1 screens; booking API contract |
 | Abdrahmane | API security review (injections, rate limiting); what personal data a public profile exposes |
 | Ludwig | With Abdrahmane: API security review; public profile data exposure; handover of his security work to Abdrahmane before leaving in January |
 
@@ -75,7 +88,7 @@ Nothing user-visible yet. Every later sprint depends on these decisions.
 ### S3 — Book and pay (04/01 – 17/01)
 | Who | Deliverable |
 |---|---|
-| Théodore | Booking API and statuses; deposit or full payment in Stripe test mode; commission (5%, or 2% for partner-school students) deducted from the creative's payout; idempotent webhooks; cancellation and refund cases; automated tests of the financial rules |
+| Théodore | Booking API and statuses (confirmed at booking, or when the deposit is paid; no acceptance by the creative); cancellation by the creative with full refund to the client; deposit or full payment in Stripe test mode; commission (5%, or 2% for partner-school students) deducted from the creative's payout; idempotent webhooks; cancellation and refund cases; automated tests of the financial rules |
 | Alexandre | Booking journey screens; client and creative personal spaces |
 | Parikshit | Bookings, payments and transaction history tables; email service integration |
 | Abdrahmane | Payment risk analysis; webhook signature checks; secrets management; authorisation tests on bookings (one user must never reach another's booking) |
@@ -88,7 +101,7 @@ Nothing user-visible yet. Every later sprint depends on these decisions.
 |---|---|
 | Alexandre | Messaging screens; review screens |
 | Parikshit | Message storage and delivery; notifications |
-| Théodore | Reviews backend (open to clients whose booking is confirmed); booking emails; design of the trust and session screens (validation code, verification, map) |
+| Théodore | Reviews backend (open to clients whose booking is confirmed); booking emails; trust and session screens (validation code, verification, map) taken from the mockups, or designed in the designer's system if missing |
 | Abdrahmane | Abuse and moderation rules; detection of phone numbers and emails in messages; GDPR retention periods |
 | Maya | Review indicators; Graine de Champion rules specification (points, levels, groups, rankings, badges) for the founders to validate |
 
@@ -119,7 +132,7 @@ Nothing user-visible yet. Every later sprint depends on these decisions.
 ### S7 — Community and businesses (01/03 – 14/03)
 | Who | Deliverable |
 |---|---|
-| Théodore | Graine de Champion engine (points, levels, groups, rankings, badges, yearly rewards); billing rules for company and school accounts; design of the announcement screens |
+| Théodore | Graine de Champion engine (points, levels, groups, rankings, badges, yearly rewards); billing rules for company and school accounts; announcement screens taken from the mockups, or designed in the designer's system if missing |
 | Alexandre | Graine de Champion and Uvision Award screens (submission, voting); company and school account screens |
 | Parikshit | Calls for tenders and casting backend; Award voting backend |
 | Abdrahmane | Vote fraud prevention; permissions for company and school accounts; security tests of the new modules |
@@ -132,8 +145,8 @@ Feature freeze on 28/03: after that date, only fixes. Uvision Ads is set aside b
 
 | Who | Deliverable |
 |---|---|
-| Théodore | Announcements backend: a client publishes a need, creatives apply, the client picks one, booking and payment follow; promo codes |
-| Alexandre | Announcement screens (publish a need, creatives' feed, applications); favourites, FAQ, blog, partners page, « le saviez-vous », comparison of creatives, temporary account deactivation |
+| Théodore | Announcements backend: a client publishes a need, creatives apply, the client picks one, booking and payment follow; quotes for large projects on the same flow (request, price from the creative, acceptance and payment); promo codes |
+| Alexandre | Announcement screens (publish a need, creatives' feed, applications); quote request and answer screens; favourites, FAQ, blog, partners page, « le saviez-vous », comparison of creatives, temporary account deactivation |
 | Parikshit | Matching announcements to creatives (category, area, availability); extension to other visual professions; final architecture and database documentation |
 | Maya | AI recommendations v1; final data dictionary; data and AI roadmap for the founders |
 | Abdrahmane | Security of announcements (spam, contact details); final security tests; incident plan; final security checklist |
@@ -178,7 +191,7 @@ The handover pack from section 6 of the kick-off email, split by owner. Nobody w
 | Théodore | Financial specification | S0 |
 | Théodore | Test payment integration | S3 – S5 |
 | Théodore | Flow documentation | S9 |
-| Théodore | `DESIGN.md` and mockups | S0, then each sprint ahead of development |
+| Théodore | `DESIGN.md` from the designer's mockups; screens the mockups miss | S2, then each sprint ahead of development |
 
 ## Risks to the plan
 
@@ -186,6 +199,7 @@ The handover pack from section 6 of the kick-off email, split by owner. Nobody w
 - **The whole specification in about 810 h.** The post-MVP modules get three sprints and no buffer. They are built in priority order; anything unfinished at the feature freeze is delivered specified and documented, and listed in the feature status.
 - **No buffer before the showroom.** The S8 freeze is followed by a one-week S9 for fixes and handover only. Mutual help comes first when a member is late.
 - **Nobody maintains the platform after 6 April.** The founders launch it from the handover pack, so documentation is a deliverable, not an afterthought.
-- **Théodore holds both design and payments.** Design is front-loaded (S0 – S2) and stays one sprint ahead of development; payment work sits in S3 – S6.
+- **The designer's mockups arrive mid-S2 and their scope is unknown.** Screens built before then use AlignUI defaults and are restyled through tokens, not rebuilt. If the mockups cover only part of the screens, Théodore extends the designer's system; the gaps are listed and sent to the founders on delivery.
+- **Théodore holds both design integration and payments.** The external designer lightens the design load; integration is done in S2 so that payment work (S3 – S6) is not squeezed.
 - **The SSK hackathon week (15–20/02)** falls in S6. If the hackathon takes the team's time, the trust and session work slips into S7 and pushes the lowest-priority extras out of S8.
-- **Decisions still open in the PRD** must be settled with the founders before the work that depends on them: the « experienced » threshold before S2 starts (21 December); quotes, what confirms a booking and opens reviews, and the list of partner schools before S3 starts (4 January); payment release with the validation code before S6 (15 February); Graine de Champion rules before S7 (1 March); whether announcements take listed or custom prices before S8 (15 March).
+- **Decisions still open in the PRD** must be settled with the founders before the work that depends on them: the « experienced » threshold, due before S2 started (21 December) and still open; cancellation by the creative (deadline, refund, consequences) and the list of partner schools before S3 starts (4 January); payment release with the validation code before S6 (15 February); Graine de Champion rules before S7 (1 March); whether announcements take listed or custom prices, and what counts as a large project for a quote, before S8 (15 March). Settled on 22 December: no acceptance by the creative, quotes only for large projects.
