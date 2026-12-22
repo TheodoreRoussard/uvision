@@ -2,6 +2,8 @@
 
 <!-- impeccable:product-schema 1 -->
 
+Design-oriented context for the interface. Scope, business rules and open questions live in `PRD.md`; the sprint plan lives in `ROADMAP.md`. This file does not repeat them.
+
 ## Platform
 
 web
@@ -14,16 +16,15 @@ Decided by the team:
 - **Database:** PostgreSQL (data model and setup by Parikshit).
 - **Authentication:** Better Auth.
 - **Deployment:** Vercel.
-
-Still open: the payment provider (Stripe Connect under study).
+- **Payment:** Stripe Connect.
 
 ## Users
 
-**Primary user (MVP): the individual client** who wants to book a photographer or videographer for a specific need (wedding, event, portrait, etc.), near them and within their budget. They arrive with a need, a location and a price range, and want to go from search to booking without waiting for a quote.
+**The individual client** arrives with a need (wedding, event, portrait…), a place and a price range, often on a phone, and wants to reach a booking without asking for a quote. They book in one of two ways: by choosing a creative from their profile and portfolio, or (after the MVP) by publishing their need as an announcement and picking among the creatives who apply. A booking is confirmed straight away (or once the deposit is paid), without waiting for the creative. Large projects such as a feature film go through a quote instead (after the MVP).
 
-**Secondary user (MVP): the professional** (photographer, videographer, or both), including students, who wants to find clients, show their portfolio and manage their availability and bookings.
+**The creative** (photographer, videographer or both, often a student) manages a storefront: portfolio, priced services, calendar, deposit settings, bookings and messages. They work from desktop as much as from mobile.
 
-**Future audiences, outside the MVP:** companies (brands, agencies, SMEs, startups) that publish calls for tenders, and schools or academies teaching visual professions that manage their students.
+Who they are and why they need Uvision: see `PRD.md` (Users, Evidence).
 
 ## Product Purpose
 
@@ -31,7 +32,7 @@ Uvision is a platform for finding and booking visual professionals. The client c
 
 It exists because reaching a creative is slow and uncertain today: quotes, back-and-forth, waiting.
 
-MVP success: one complete journey that can be tested end to end.
+The MVP (14 February 2027) is one complete journey, tested end to end:
 
 1. The client searches for a photographer or videographer.
 2. They view the professional's profile and portfolio.
@@ -49,75 +50,39 @@ What neighbours do not do: social networks give visibility without converting it
 ## Operating Context
 
 - Used on mobile and on desktop.
-- Starting market: France. International expansion is a longer-term ambition.
-- The client searches by city, postcode or geolocation, with an interactive map of results.
-- On the day of the session, client and professional are together on site: that is where the session is validated with a code (see below).
-- The project is run by a student team for two cofounders; the result must be easy to take over after the team leaves (code, mockups, documentation).
+- All of France, all twelve categories from day one.
+- In the MVP, the client searches by city or postcode. A map of results comes later.
+- On the day of the session, client and creative are together on site: that is where the session is validated with a code (after the MVP).
+- The team stops after the showroom on 6 April 2027 and the founders take over: designs, components and documentation must be easy to pick up.
 
 ## Capabilities and Constraints
 
-### In the MVP
+The interface has to hold these screens and features; their exact content is in `PRD.md` (Scope).
 
-- **Search** by category, location, budget and type of professional; a professional can also be searched by name.
-- **Categories:** Events, Sport, Corporate / Business, Fashion & Portrait, Real estate, Products / E-commerce, Lifestyle / Social media, Photobooth, Video / film production, Drone, Travel / nature, Technical / specialised.
-- **Budget ranges:** under €100, €100–200, €200–500, €500 and over, custom amount.
-- **Types of professional:** Photographer, Videographer, Photographer + Videographer.
-- **Advanced filters**, visible after the first search: availability (immediate or on a date), rating and number of reviews, equipment (drone, 4K camera…), extra services (printed albums…), travel area.
-- **Profile card** in the results: cover photo, name and rating, type of service, base price or package, availability, portfolio preview.
-- **Full profile:** portfolio, biography, description, detailed prices, client reviews.
-- **Booking:** choice of service and date, online payment, confirmation by email and SMS, tracking in the personal space of both client and professional.
-- **Deposit**, at the professional's choice: can be turned on or off, fixed amount or percentage, limited to certain services, with refund conditions. The client clearly sees the amount due now, the balance and the due dates.
-- **Sign-up and sign-in**, client and professional profiles, professional's calendar.
+- **MVP:** search with advanced filters, result cards, full profile with portfolio, booking of a service and slot, payment with deposit, personal space for client and creative, messaging, reviews, sign-up and creative storefront.
+- **By the showroom:** validation code, map, full verification, Graine de Champion levels and rankings, Uvision Award, announcements, company and school accounts, secondary pages.
 
-### Planned after the MVP
+Design constraints:
 
-- **Validation code:** the client receives a unique code when booking and gives it to the professional at the end of the session; entering the code validates the session and releases the payment.
-- **Messaging** between client and professional.
-- **Graine de Champion (GDC):** points per shoot, 50 levels, five groups (Apprentis, Confirmés, Experts, Élite, Champions), national and international rankings, badges, yearly rewards.
-- **Uvision Award:** photo and video competition twice a year, for professionals only, with voting by registered users.
-- **Uvision Ads:** carousel advertising slots for brands, on the home page, the search page and the professional dashboard.
-- **Company and School accounts**, calls for tenders and casting.
-- Favourites, FAQ, blog, partners page, « le saviez-vous » (did you know), yearly recap, comparison of professionals, link to a Behance portfolio, promo codes, temporary account deactivation.
-- Extension to other visual professions: graphic designers, video editors, motion designers, illustrators, retouchers, content creators.
-- Recommendations by artificial intelligence.
+- **Two languages:** every screen works in French and English, including longer French strings. The default language is not decided.
+- **Money on screen:** price, deposit, balance, due dates and refund conditions are shown before the user commits.
+- **Sensitive data:** identity documents and payment details are handled by the payment provider; screens never ask for more than they need.
+- **Open questions:** several screens depend on undecided rules (what counts as a large project for a quote, cancellation by the creative, announcement pricing, experienced filter, GDC rules). Check `PRD.md` (Open Questions) and ask before designing one of them; invent nothing.
 
-### Constraints
-
-- **Professional verification:** identity, phone verified by SMS, identity document, status (SIRET number, optional for students), IBAN, two-factor authentication.
-- **GDPR** and data protection, especially identity documents and payment data.
-- **Payment** through a marketplace-type solution; Stripe Connect is under study, nothing is settled.
-
-- **Interface languages:** French and English (team decision). Every screen must work in both, including longer French strings. Which language is shown by default is not defined.
-
-### Working assumptions
-
-Adopted by the team to move forward, to be confirmed by the founders because the source documents contradict each other on these points.
-
-- **Payment flow:** the client pays on the platform, not directly to the professional.
-- **Revenue model:** freemium for professionals, plus a commission on bookings. What the free and paid offers contain, and the commission rate, are not defined. The yearly fees in the specification (€24/year for students, €48/year for professionals) are not carried over as they stand.
-
-### Open decisions
-
-The source documents contradict each other or are incomplete on these points. Invent nothing: ask before designing a screen that depends on one of them.
-
-- **Quotes:** the promise is "no quotes", but a « PROJET » (project) slot in the calendar allows prices on quote (music videos, shoots abroad).
-- **Name:** "Uvision" everywhere, "YouVision" mentioned once.
-- **GDC:** the role of speed in the score, the benefits attached to rewards ("to be defined"), and the level rule (levels are said never to reset to zero, yet the career score can go down).
 ## Brand Commitments
 
 - **Name:** Uvision.
 - **Slogan:** « Réservez * Créez * Brillez » (Book, Create, Shine). The slogan exists in French only.
 - **Positioning line:** « Simple. Rapide. Instantané. » (Simple. Fast. Instant.) In French only.
-- **Colours:** blue, purple, grey and white are the founders' initial orientation, explicitly not binding.
-- **Creative freedom:** there is no logo, mascot, brand guidelines or mockup. The founders deliberately leave the team free to propose its vision; logo, mascot and guidelines are among the directions to explore.
+- **Visual identity by an external web designer (founders' decision, 22 December 2026):** the founders hired a web designer for the visual identity of the app and the website. The logo and the mockups are expected around 29 December 2026; the team integrates them as delivered. The team no longer proposes its own logo, mascot, palette or art direction.
+- **Colours:** blue, purple, grey and white were the founders' initial orientation; the designer's mockups replace it once delivered.
+- **Until the mockups arrive:** screens are built for structure and behaviour with AlignUI's neutral defaults, without inventing a visual direction, so the designer's identity can be applied through `DESIGN.md` tokens without rework.
 
 ## Evidence on Hand
 
-- `ESILV PROJET UVISION.pdf`: functional specification (19 pages).
-- `ESILV SUMMARY UVISION.pdf`: executive summary (team, project, advantages, customers).
-- `Re- Project Kick-off.pdf`: the founders' kick-off email (vision, priorities, deliverables).
+Sources and research are listed in `PRD.md` (Evidence).
 
-Gaps that must not be filled with invention: no logo, no portfolio photos or videos, no real registered professional, no review or testimonial, no usage figures, no confirmed partnership with a brand or school (Canon, Sony, etc. are named as advertising targets, not as partners).
+Gaps that must not be filled with invention in designs: no logo until the designer delivers it, no portfolio photos or videos, no real registered creative, no review or testimonial, no usage figures, no confirmed partnership with a brand or school. Use clearly marked placeholders instead.
 
 ## Product Principles
 
@@ -125,4 +90,4 @@ Gaps that must not be filled with invention: no logo, no portfolio photos or vid
 2. **The professional's work is the proof.** Portfolio, reviews and price carry the client's decision.
 3. **Money is always readable.** Price, deposit, balance and refund conditions are visible before committing.
 4. **Trust is protected on both sides.** Verified professionals for the client, guaranteed payment for the professional.
-5. **A complete journey before extra features.** The MVP comes before gamification, advertising and competitions.
+5. **A complete journey before extra features.** The MVP comes before gamification, competitions and announcements.
