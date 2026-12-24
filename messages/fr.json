@@ -1,0 +1,17 @@
+{
+  "common": {
+    "appTitle": "Uvision",
+    "appDescription": "Socle applicatif Uvision"
+  },
+  "home": {
+    "title": "Uvision",
+    "subtitle": "Socle technique initialisé."
+  },
+  "localeSwitcher": {
+    "label": "Langue",
+    "fr": "FR",
+    "en": "EN",
+    "frLabel": "Français",
+    "enLabel": "Anglais"
+  }
+}

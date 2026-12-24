@@ -1,0 +1,17 @@
+{
+  "common": {
+    "appTitle": "Uvision",
+    "appDescription": "Uvision application foundation"
+  },
+  "home": {
+    "title": "Uvision",
+    "subtitle": "Project foundation initialized."
+  },
+  "localeSwitcher": {
+    "label": "Language",
+    "fr": "FR",
+    "en": "EN",
+    "frLabel": "French",
+    "enLabel": "English"
+  }
+}
