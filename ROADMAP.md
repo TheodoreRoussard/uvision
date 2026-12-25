@@ -24,11 +24,11 @@ About two sprints behind: S0 is partly done, S1 has not started.
 
 | Sprint | Status | Detail |
 |---|---|---|
-| S0 | Partly done | Done: PRD and roadmap (Théodore); security requirements, `SECURITY.md` (Ludwig, on `main`); repository scaffold, Next.js, Drizzle, Better Auth, i18n, CI (Alexandre, merged into `main`, PR #4). Missing: data model beyond authentication tables (Parikshit); GitHub milestones and issues, Stripe Connect note, financial specification (Théodore); risk analysis, threat model and permissions matrix not in the repository (Abdrahmane); data dictionary and indicators not in the repository (Maya). |
+| S0 | Partly done | Done: PRD and roadmap (Théodore); security requirements, `SECURITY.md` (Ludwig, on `main`); repository scaffold, Next.js, Drizzle, Better Auth, i18n, CI (Alexandre, merged into `main`, PR #4). Missing: data model beyond authentication tables (Parikshit); GitHub issues (milestones M0 – M10 created on 25 December), Stripe Connect note, financial specification (Théodore); risk analysis, threat model and permissions matrix not in the repository (Abdrahmane); data dictionary and indicators not in the repository (Maya). |
 | S1 | Not started | No storefront screen or business table yet. |
 | S2 | Not started | Runs over the holidays. The designer's logo and mockups are expected around 29 December. |
 
-**To catch up before follow-up meeting 3 (4–9 January):** data model v1; GitHub milestones and issues; Stripe note and financial specification; then the storefront (M1). The search (M2) will probably not be ready for the meeting demo: say so at the meeting rather than hide it.
+**To catch up before follow-up meeting 3 (4–9 January):** data model v1; GitHub issues under the milestones; Stripe note and financial specification; then the storefront (M1). The search (M2) will probably not be ready for the meeting demo: say so at the meeting rather than hide it.
 
 ## Timeline
 
