@@ -246,13 +246,11 @@ footer{font-size:13px;color:var(--muted)}
     <div class="two">
       <div class="box">
         <h3>To settle with the founders</h3>
-        <p class="deadline">Before S3 starts, on 4 January</p>
+        <p class="deadline">After the first navigable demo</p>
         <ul>
-          <li><b>Cancellation by the creative.</b> Up to when, with what refund to the client, and what consequence for the creative?</li>
-          <li><b>Partner schools.</b> Which schools, and which email domains prove a student's status (2% commission)?</li>
-          <li><b>« Experienced » filter</b>, due on 21 December, still open. How many bookings completed on Uvision? The filter is empty at launch.</li>
+          <li><b>Cancellation by the creative, partner schools, « experienced » threshold, when reviews open, scope of the mockups.</b> Parked until a working product can be shown; the team builds with configurable defaults meanwhile.</li>
         </ul>
-        <p class="deadline">Later, before the module that depends on it</p>
+        <p class="deadline">Before the module that depends on it</p>
         <ul>
           <li><b>Payment release</b>, before S6 (15 February). Is the payment released when the validation code is entered, or when the photos are delivered?</li>
           <li><b>Graine de Champion rules</b>, before S7 (1 March). The role of speed in the score, the rewards, and how levels never reset while the score can go down.</li>
@@ -415,8 +413,6 @@ footer{font-size:13px;color:var(--muted)}
     var when = next.a<=TODAY ? 'This week' : 'From '+fmt(next.a)+' to '+fmt(next.b-1);
     S.appendChild(cell('Next school meeting', next.name, when+(next.demo?'. Demo: <b>'+next.demo+'</b>.':'.')));
   }
-  var dl18=42-TODAY;
-  if(dl18>0){ S.appendChild(cell('Decisions expected from the founders','3 decisions','Before <b>4 January</b>, in '+dl18+' days. <a href="#decisions">See the decisions</a>')); }
   S.appendChild(cell('Progress at 25 December','About two sprints behind','S0 partly done (PRD, security requirements and scaffold merged; data model, tracking and financial specification missing); S1 not started. <a href="https://github.com/TheodoreRoussard/uvision/blob/main/ROADMAP.md">Details</a>'));
   var mine=cell('', '', ' ', 'st-mine'); mine.hidden=true; S.appendChild(mine);
 

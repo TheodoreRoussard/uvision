@@ -83,22 +83,29 @@ Project success (6 April 2027) is **the whole specification built, tested and re
 
 ## Open Questions
 - [x] **Quotes:** kept only for large projects, such as a feature film; fixed-price booking stays the rule (founders, 22 Dec. 2026).
-- [ ] **What counts as a large project:** is a quote allowed by category (Video / film production), above an amount, or for any service the creative marks « on quote »? Is the commission the same? — needed before S8.
 - [x] **Booking confirmation:** no acceptance by the creative; confirmed immediately, or once the deposit is paid if there is one; the creative can cancel (founders, 22 Dec. 2026). Reviews open at confirmation.
-- [ ] **Cancellation by the creative:** up to when, with what refund to the client (full, deposit included, presumably), and with what consequence for the creative (visible on the profile, Graine de Champion points)? — needed before S3 (4 January).
 - [ ] **Success targets:** conversion and "regular clients" thresholds after launch.
 - [x] **Commission:** fixed, deducted from the creative's payout — 5% for professionals, 2% for students of partner schools (founders, Nov. 2026).
-- [ ] **Partner schools:** which schools, and which email domains prove a student's status?
 - [ ] **Freemium:** what the free and paid creative offers contain, next to the commission. The yearly fees in the specification (€24 for students, €48 for professionals) are not carried over as they stand.
-- [ ] **"Experienced" filter:** the team proposes at least N bookings completed on Uvision; which N? The filter is empty at launch, when nobody has bookings yet.
 - [ ] **Announcements:** do creatives apply with their listed services and prices, or with a custom price? A custom price comes close to the quote the product promises to remove.
 - [ ] **Beta testers:** how many clients and survey creatives will test the beta, and do the photo/video respondents suffice (most respondents are illustrators)?
 - [x] **Intellectual property:** all code produced in the project belongs to ESILV.
-- [ ] **Right to operate after the showroom:** since ESILV owns the code, on what terms (licence or agreement with ESILV) can the founders run and modify it in production? — needed before the handover (S9).
 - [ ] **Name:** "Uvision" vs "YouVision" — the designer's logo may settle it.
-- [ ] **Designer's mockups:** which screens they cover (MVP journey only, or also the post-MVP modules and the website), mobile and desktop, dark theme, French and English strings, the file format (Figma or images), whether the source files and a component library come with them, and whom to ask when a screen is missing — to confirm with the founders when the mockups arrive (around 29 December).
 - [ ] **Validation code and payment release:** photos are delivered after the session; is the payment released when the code is entered, or when the photos are delivered?
 - [ ] **Graine de Champion rules:** the role of speed in the score, the benefits attached to rewards, and how levels "never reset" while the career score can go down — needed before S7.
+
+### Parked until the first navigable demo
+Decided by Théodore on 25 December 2026: these questions only make sense once a working product can be shown, and they are easy to settle then. The team builds with the provisional default below, kept configurable, and puts the questions to the founders right after the first navigable demo.
+
+| Question for the founders | Provisional default the team builds with |
+|---|---|
+| **Cancellation by the creative:** up to when before the session, with what refund to the client, and with what consequence for the creative (mention on the profile, suspension after repeated cancellations)? | Allowed at any time; full refund to the client, deposit included; no penalty yet |
+| **Partner schools:** which schools, and which email domains prove a student's status (2% commission)? | An editable list of email domains, empty at first |
+| **"Experienced" filter:** at least N bookings completed on Uvision; is N = 5 right, and should the filter stay hidden while too few creatives qualify? | N = 5, configurable; filter hidden while no creative qualifies |
+| **When reviews open:** bookings are confirmed without the creative, so a review could come before the session; can reviews open only after the session date? | Reviews open after the session date |
+| **Designer's mockups:** which screens (app and website, MVP or later modules), mobile and desktop, dark theme, French and English, file format and source files, direct contact with the designer for missing screens? | Integrate what is delivered; list the missing screens |
+| **What counts as a large project** for a quote: a category (Video / film production), a minimum amount, or a service the creative marks « on quote »? Same commission? | Nothing built before S8 |
+| **Right to operate after the showroom:** ESILV owns the code; on what terms can the founders run and modify it in production? | Needed before the handover (S9) |
 
 ## Risks
 | Risk | Likelihood | Impact | Mitigation |
