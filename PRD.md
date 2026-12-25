@@ -93,7 +93,8 @@ Project success (6 April 2027) is **the whole specification built, tested and re
 - [ ] **"Experienced" filter:** the team proposes at least N bookings completed on Uvision; which N? The filter is empty at launch, when nobody has bookings yet.
 - [ ] **Announcements:** do creatives apply with their listed services and prices, or with a custom price? A custom price comes close to the quote the product promises to remove.
 - [ ] **Beta testers:** how many clients and survey creatives will test the beta, and do the photo/video respondents suffice (most respondents are illustrators)?
-- [ ] **Intellectual property:** the code currently belongs to the school; transfer terms to the founders are to be clarified.
+- [x] **Intellectual property:** all code produced in the project belongs to ESILV.
+- [ ] **Right to operate after the showroom:** since ESILV owns the code, on what terms (licence or agreement with ESILV) can the founders run and modify it in production? — needed before the handover (S9).
 - [ ] **Name:** "Uvision" vs "YouVision" — the designer's logo may settle it.
 - [ ] **Designer's mockups:** which screens they cover (MVP journey only, or also the post-MVP modules and the website), mobile and desktop, dark theme, French and English strings, the file format (Figma or images), whether the source files and a component library come with them, and whom to ask when a screen is missing — to confirm with the founders when the mockups arrive (around 29 December).
 - [ ] **Validation code and payment release:** photos are delivered after the session; is the payment released when the code is entered, or when the photos are delivered?
@@ -112,6 +113,7 @@ Project success (6 April 2027) is **the whole specification built, tested and re
 | Payment and identity data breach (GDPR) | Low | High | Delegate identity and card data to the payment provider; threat model and security tests before production |
 | AI replacing some categories (products, real estate) | Medium | Low (MVP) | Watch category demand after launch |
 | Scope: the whole specification in about 810 h (six people until January, then five); the post-MVP modules get three sprints and no buffer | High | High | Build in priority order (trust and session, community, businesses, announcements, AI, extras); feature freeze on 28 March; anything unfinished is delivered specified and documented |
+| The founders cannot legally run the code they receive, since ESILV owns it | Medium | High | Founders settle the terms with ESILV before S9; the go-live procedure assumes they have |
 | No one maintains the platform after the showroom | High | Medium | Handover pack, go-live procedure and known-issues list written for whoever the founders hire |
 
 ---

@@ -251,7 +251,6 @@ footer{font-size:13px;color:var(--muted)}
           <li><b>Cancellation by the creative.</b> Up to when, with what refund to the client, and what consequence for the creative?</li>
           <li><b>Partner schools.</b> Which schools, and which email domains prove a student's status (2% commission)?</li>
           <li><b>« Experienced » filter</b>, due on 21 December, still open. How many bookings completed on Uvision? The filter is empty at launch.</li>
-          <li><b>Intellectual property.</b> The code belongs to the school; the transfer terms are still to be set.</li>
         </ul>
         <p class="deadline">Later, before the module that depends on it</p>
         <ul>
@@ -263,6 +262,7 @@ footer{font-size:13px;color:var(--muted)}
         <ul>
           <li><b>Booking confirmation.</b> No acceptance by the creative: confirmed immediately, or once the deposit is paid. The creative can cancel.</li>
           <li><b>Quotes.</b> Kept only for large projects, such as a feature film. Fixed prices stay the rule.</li>
+          <li><b>Intellectual property.</b> All code produced belongs to ESILV. The founders still need terms with ESILV to run it after the showroom.</li>
           <li><b>Visual identity.</b> Logo and mockups by the founders' web designer, expected around 29 December.</li>
         </ul>
       </div>
@@ -416,8 +416,8 @@ footer{font-size:13px;color:var(--muted)}
     S.appendChild(cell('Next school meeting', next.name, when+(next.demo?'. Demo: <b>'+next.demo+'</b>.':'.')));
   }
   var dl18=42-TODAY;
-  if(dl18>0){ S.appendChild(cell('Decisions expected from the founders','4 decisions','Before <b>4 January</b>, in '+dl18+' days. <a href="#decisions">See the decisions</a>')); }
-  S.appendChild(cell('Progress at 22 December','About two sprints behind','S0 partly done (PRD, security requirements, scaffold not yet merged); S1 not started. <a href="https://github.com/TheodoreRoussard/uvision/blob/main/ROADMAP.md">Details</a>'));
+  if(dl18>0){ S.appendChild(cell('Decisions expected from the founders','3 decisions','Before <b>4 January</b>, in '+dl18+' days. <a href="#decisions">See the decisions</a>')); }
+  S.appendChild(cell('Progress at 25 December','About two sprints behind','S0 partly done (PRD, security requirements and scaffold merged; data model, tracking and financial specification missing); S1 not started. <a href="https://github.com/TheodoreRoussard/uvision/blob/main/ROADMAP.md">Details</a>'));
   var mine=cell('', '', ' ', 'st-mine'); mine.hidden=true; S.appendChild(mine);
 
   var team=[

@@ -18,17 +18,17 @@ Visual version (status, Gantt chart, per-person filter): [`docs/index.html`](doc
 - **The visual identity comes from the founders' web designer** (decided 22 December 2026). Logo and mockups are expected around 29 December, during S2. Théodore no longer creates the visual direction: he turns the mockups into `DESIGN.md` and Tailwind tokens, checks them against the PRD, and designs with `impeccable` only the screens the mockups do not cover. Until then, screens are built with AlignUI's neutral defaults.
 - **Bookings and quotes (founders, 22 December 2026):** a booking is confirmed without the creative's acceptance, immediately or once the deposit is paid, and the creative can cancel it. Quotes are kept only for large projects (a feature film, for example) and are built in S8 with announcements, which share the same « custom price, then booking » flow.
 
-## Progress at 22 December 2026 (S2, day 2)
+## Progress at 25 December 2026 (S2, day 5)
 
 About two sprints behind: S0 is partly done, S1 has not started.
 
 | Sprint | Status | Detail |
 |---|---|---|
-| S0 | Partly done | Done: PRD and roadmap (Théodore); security requirements, `SECURITY.md` (Ludwig, on `main`); repository scaffold, Next.js, Drizzle, Better Auth, i18n, CI (Alexandre, on `feat/s0-foundations`, not merged). Missing: data model beyond authentication tables (Parikshit); GitHub milestones and issues, Stripe Connect note, financial specification (Théodore); risk analysis, threat model and permissions matrix not in the repository (Abdrahmane); data dictionary and indicators not in the repository (Maya). |
+| S0 | Partly done | Done: PRD and roadmap (Théodore); security requirements, `SECURITY.md` (Ludwig, on `main`); repository scaffold, Next.js, Drizzle, Better Auth, i18n, CI (Alexandre, merged into `main`, PR #4). Missing: data model beyond authentication tables (Parikshit); GitHub milestones and issues, Stripe Connect note, financial specification (Théodore); risk analysis, threat model and permissions matrix not in the repository (Abdrahmane); data dictionary and indicators not in the repository (Maya). |
 | S1 | Not started | No storefront screen or business table yet. |
 | S2 | Not started | Runs over the holidays. The designer's logo and mockups are expected around 29 December. |
 
-**To catch up before follow-up meeting 3 (4–9 January):** merge the scaffold and the PRD branch into `main`; data model v1; GitHub milestones and issues; Stripe note and financial specification; then the storefront (M1). The search (M2) will probably not be ready for the meeting demo: say so at the meeting rather than hide it.
+**To catch up before follow-up meeting 3 (4–9 January):** data model v1; GitHub milestones and issues; Stripe note and financial specification; then the storefront (M1). The search (M2) will probably not be ready for the meeting demo: say so at the meeting rather than hide it.
 
 ## Timeline
 
@@ -202,4 +202,4 @@ The handover pack from section 6 of the kick-off email, split by owner. Nobody w
 - **The designer's mockups arrive mid-S2 and their scope is unknown.** Screens built before then use AlignUI defaults and are restyled through tokens, not rebuilt. If the mockups cover only part of the screens, Théodore extends the designer's system; the gaps are listed and sent to the founders on delivery.
 - **Théodore holds both design integration and payments.** The external designer lightens the design load; integration is done in S2 so that payment work (S3 – S6) is not squeezed.
 - **The SSK hackathon week (15–20/02)** falls in S6. If the hackathon takes the team's time, the trust and session work slips into S7 and pushes the lowest-priority extras out of S8.
-- **Decisions still open in the PRD** must be settled with the founders before the work that depends on them: the « experienced » threshold, due before S2 started (21 December) and still open; cancellation by the creative (deadline, refund, consequences) and the list of partner schools before S3 starts (4 January); payment release with the validation code before S6 (15 February); Graine de Champion rules before S7 (1 March); whether announcements take listed or custom prices, and what counts as a large project for a quote, before S8 (15 March). Settled on 22 December: no acceptance by the creative, quotes only for large projects.
+- **Decisions still open in the PRD** must be settled with the founders before the work that depends on them: the « experienced » threshold, due before S2 started (21 December) and still open; cancellation by the creative (deadline, refund, consequences) and the list of partner schools before S3 starts (4 January); the founders' right to run the ESILV-owned code before the handover (S9); payment release with the validation code before S6 (15 February); Graine de Champion rules before S7 (1 March); whether announcements take listed or custom prices, and what counts as a large project for a quote, before S8 (15 March). Settled on 22 December: no acceptance by the creative, quotes only for large projects.
